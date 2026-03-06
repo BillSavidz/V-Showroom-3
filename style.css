@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap'); /* Poppins font family*/
+
+.showroom-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 0.5rem 0;
+  font-size: larger; ;
+}
+
+.title-logo {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+}
+
+
+header {
+  background-color: #1e3a8a;
+  color: white;
+  padding: 1rem 2rem;
+  text-align: center;
+}
+
+header a {
+  color: white;
+}
+
+header a:visited {
+  color: white;
+}
+
+
+header .logo {
+  height: 60px;
+  display: block;
+  margin: 0 auto 0.5rem;
+}
+
+footer {
+  background-color: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+footer a {
+  color: white;
+  margin: 0 0.3rem;
+}
+
+footer a:visited {
+  color: white;
+}
+
+.vehicle-grid {
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+}
+
+.vehicle-card {
+  /* background-color: white; */
+  background-color: white;
+  border-radius: 12px;
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 
+    transform 0.25s cubic-bezier(0.4, 0, 0.2, 1),
+    box-shadow 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: transform;
+  position: relative; /* required for logo positioning */
+}
+
+/* .brand-logo {
+  position: absolute;          
+  top: 12px;                   
+  right: 14px;                 
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  opacity: 0.95;
+  z-index: 10;                
+  pointer-events: none;       
+} */
+
+/* .brand-logo {                              
+  background: rgba(255,255,255,0.85);
+  border-radius: 6px;
+  padding: 3px;
+  backdrop-filter: blur(4px);
+} */
+
+.vehicle-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 16px 30px rgba(0,0,0,0.18);
+}
+
+/* Consistent sizing of images */
+.vehicle-card a img {
+  display: block;
+  width: 100%;
+  height: 140px;          /* force consistent visual height */
+  object-fit: contain;    /* keeps proportions */
+  padding: 12px;
+  transition: transform 0.4s ease;
+}
+
+/* Overlay logo */
+.brand-logo {
+  scale: 160%;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 17px;
+  height: 17px;
+  object-fit: contain;
+  opacity: 0.95;
+  z-index: 10;
+  pointer-events: none;
+
+  backdrop-filter: blur(4px);
+  background: rgba(255, 255, 255, 0.85);
+  /* border-radius: 10px; */
+  padding: 3px;
+}
+
+.vehicle-card:hover img {
+  /* transform: scale(1.10) translateY(10px); */
+}
+
+.vehicle-card h2 {
+  margin: 1rem;
+  color: #1e3a8a;
+}
+
+.vehicle-card p {
+  margin: 0 1rem 1rem;
+}
+
+.price-tags {
+  margin: 0 1rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.price {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  font-weight: bold;
+  color: white;
+  margin-right: 0.5rem;
+}
+
+.price.new {
+  background-color: #16a34a;
+}
+
+.price.preowned {
+  background-color: #2563eb;
+}
+
+.tax-note {
+  text-align: center;
+  font-style: italic;
+  margin: 1rem 0;
+  color: #555;
+}
